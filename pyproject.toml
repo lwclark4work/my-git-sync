@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "my-git-sync"
+version = "0.1.0"
+description = "Keep a fleet of Git repos cloned and synced across machines, host-agnostic."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "my-git-sync contributors" }]
+keywords = ["git", "sync", "multi-repo", "registry", "github", "gitlab", "bitbucket"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Version Control :: Git",
+    "Topic :: Utilities",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/lwclark4work/my-git-sync"
+Issues = "https://github.com/lwclark4work/my-git-sync/issues"
+
+[project.scripts]
+my-git-sync = "my_git_sync.cli:main"
+mgs = "my_git_sync.cli:main"
+
+[tool.setuptools]
+packages = ["my_git_sync", "my_git_sync.commands"]

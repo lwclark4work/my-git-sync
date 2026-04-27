@@ -1,0 +1,18 @@
+# Project handoff
+
+This repo uses **HANDOFF.md** at the root as the shared snapshot of context and next steps.
+
+## After `git pull`
+
+1. Open and read **HANDOFF.md** before making changes.
+2. Confirm you are on the intended branch (e.g. `main`).
+
+## Before `git push` or ending a substantive session
+
+1. Update **HANDOFF.md** sections **Now**, **Next**, and **Blocked / decisions** if anything material changed.
+2. Refresh **Last updated** (date + optional machine name).
+3. Commit the handoff with your other changes when it reflects the new state (e.g. `chore: update handoff` if it is the only change).
+
+## Secrets
+
+- Do not put secrets in HANDOFF.md. Use **`.env`** locally (gitignored) and **`.env.example`** in the repo with placeholder names only.
