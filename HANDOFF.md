@@ -10,6 +10,7 @@ Short shared notes for whoever picks this repo up next (you, on a different mach
 
 ## Next
 
+- **Try it on macOS.** Walkthrough lives at [docs/install-macos.md](docs/install-macos.md).
 - (Optional) Publish to PyPI.
 - (Optional) Add `examples/cursor/extension/` with a minimal Cursor / VS Code extension wrapping the CLI.
 - (Optional) Add CI to run the test suite on push.
@@ -20,4 +21,5 @@ Short shared notes for whoever picks this repo up next (you, on a different mach
 
 ## Last updated
 
-- _yyyy-mm-dd_ — initial scaffold.
+- 2026-04-27 — Added `docs/install-macos.md` for macOS pickup.
+- 2026-04-27 — Initial scaffold pushed to GitHub.
